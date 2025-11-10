@@ -70,62 +70,6 @@ plot_beta_FGM(y, result_beta, "surface3d")
 cat("\n=== ANALYSIS COMPLETED ===\n")
 
 ###---------------------------------------------
-
-ggplot(dados_dsb, aes(x = Depression)) +
-  geom_histogram(
-    aes(y = after_stat(density)),
-    fill = "white",
-    color = "black",
-    binwidth = 0.005
-  ) +
-  geom_density(
-    color = "red",
-    fill = "blue",
-    alpha = 0.2,
-    linewidth = 1
-  ) +
-  labs(
-    title = "", 
-    x = "Depression",
-    y = "density"
-  ) +
-  theme_minimal(base_size = 13) +
-  theme(
-    plot.title = element_text(face = "bold", hjust = 0.5),
-    axis.line = element_line(colour = "black", linewidth = 0.6),
-    panel.border = element_rect(colour = "black", fill = NA, linewidth = 0.8),
-    axis.title.x = element_text(size = 16, face = "bold"),  
-    axis.title.y = element_text(size = 16, face = "bold")   
-  )
-
-#-------------------------------------------------
-
-ggplot(dados_dsb, aes(x = Alcohol_use_disorders)) +
-  geom_histogram(
-    aes(y = after_stat(density)),
-    fill = "white",
-    color = "black",
-    binwidth = 0.005
-  ) +
-  geom_density(
-    color = "red",
-    fill = "blue",
-    alpha = 0.2,
-    linewidth = 1
-  ) +
-  labs(
-    title = "",
-    x = "Alcohol use Disorders",
-    y = "density"
-  ) +
-  theme_minimal(base_size = 13) +
-  theme(
-    plot.title = element_text(face = "bold", hjust = 0.5),
-    axis.line = element_line(colour = "black", linewidth = 0.6),
-    panel.border = element_rect(colour = "black", fill = NA, linewidth = 0.8),
-    axis.title.x = element_text(size = 16, face = "bold"),
-    axis.title.y = element_text(size = 16, face = "bold") 
-  )
 ###-----------------------------------------------------------------------------
 
 
